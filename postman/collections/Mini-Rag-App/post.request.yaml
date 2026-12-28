@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{api}}/upload/1"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: file
+      key: file
+      src:
+        - /C:/Users/Ahmed/Downloads/New folder/Ahmed_Hamdy__CV.pdf
+      description: ""
+      disabled: false
+order: 2000
